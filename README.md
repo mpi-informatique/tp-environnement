@@ -18,4 +18,5 @@ Mettre à jour la bibliothèque OCaml dans le Codespace : `opam upgrade mpi-info
 ## Commandes utiles
 
 - **C (Makefile CCINP)** : `make` (`gcc -o main.exe -Wall *.c -lm`), `make safe` (avec `-Wextra -fsanitize=address`), `make clean`.
+- **Exercices LeetCode** : voir [`leetcode/`](leetcode/README.md) (`cd leetcode && make <nom>`).
 - **Débogage OCaml (VS Code)** : compiler avec `ocamlc -g -o main.bc main.ml`, puis F5 (**OCaml : déboguer un bytecode**).

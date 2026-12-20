@@ -17,9 +17,14 @@ Pour supprimer les exécutables générés : `make clean`.
 | [`mp2i/facile/balanced_binary_tree.c`](mp2i/facile/balanced_binary_tree.c) | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Tester si un arbre binaire est équilibré en hauteur. |
 | [`mp2i/facile/diameter_of_binary_tree.c`](mp2i/facile/diameter_of_binary_tree.c) | [Diameter Of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Longueur du plus long chemin entre deux nœuds d'un arbre binaire. |
 | [`mp2i/facile/find_champion_ii.c`](mp2i/facile/find_champion_ii.c) | [Find Champion Ii](https://leetcode.com/problems/find-champion-ii/) | Trouver l'unique sommet sans prédécesseur dans un graphe orienté acyclique. |
-| [`mp2i/facile/last_stone_weight.c`](mp2i/facile/last_stone_weight.c) | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Détruire deux à deux les deux plus lourdes pierres jusqu'à en laisser au plus une. |
+| [`mp2i/facile/keys_and_rooms.c`](mp2i/facile/keys_and_rooms.c) | [Keys And Rooms](https://leetcode.com/problems/keys-and-rooms/) | Déterminer si toutes les salles sont accessibles depuis la salle 0. |
+| [`mp2i/facile/kth_smallest_element_in_a_bst.c`](mp2i/facile/kth_smallest_element_in_a_bst.c) | [Kth Smallest Element In A Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Trouver la k-ième plus petite valeur d'un arbre binaire de recherche. |
+| [`mp2i/facile/max_area_of_island.c`](mp2i/facile/max_area_of_island.c) | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | Aire maximale d'une île dans une grille binaire. |
 | [`mp2i/facile/merge_two_sorted_lists.c`](mp2i/facile/merge_two_sorted_lists.c) | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Fusionner deux listes chaînées triées. |
+| [`mp2i/facile/number_of_islands.c`](mp2i/facile/number_of_islands.c) | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | Compter le nombre d'îles dans une grille binaire. |
+| [`mp2i/facile/powx_n.c`](mp2i/facile/powx_n.c) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Calculer x puissance n pour un entier relatif n. |
 | [`mp2i/facile/valid_parentheses.c`](mp2i/facile/valid_parentheses.c) | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Vérifier qu'une chaîne de parenthèses, crochets et accolades est bien parenthésée. |
+| [`mp2i/facile/validate_binary_search_tree.c`](mp2i/facile/validate_binary_search_tree.c) | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Vérifier qu'un arbre binaire est un arbre binaire de recherche. |
 
 ### Moyen
 
@@ -28,23 +33,19 @@ Pour supprimer les exécutables générés : `make clean`.
 | [`mp2i/moyen/coin_change.c`](mp2i/moyen/coin_change.c) | [Coin Change](https://leetcode.com/problems/coin-change/) | Nombre minimal de pièces nécessaires pour former un montant donné. |
 | [`mp2i/moyen/count_good_numbers.c`](mp2i/moyen/count_good_numbers.c) | [Count Good Numbers](https://leetcode.com/problems/count-good-numbers/) | Compter les chaînes de n chiffres avec chiffres pairs aux indices pairs et premiers aux indices impairs (modulo 10^9 + 7). |
 | [`mp2i/moyen/furthest_building_you_can_reach.c`](mp2i/moyen/furthest_building_you_can_reach.c) | [Furthest Building You Can Reach](https://leetcode.com/problems/furthest-building-you-can-reach/) | Indice du plus lointain immeuble atteignable avec un stock de briques et d'échelles. |
-| [`mp2i/moyen/keys_and_rooms.c`](mp2i/moyen/keys_and_rooms.c) | [Keys And Rooms](https://leetcode.com/problems/keys-and-rooms/) | Déterminer si toutes les salles sont accessibles depuis la salle 0. |
+| [`mp2i/moyen/h_index.c`](mp2i/moyen/h_index.c) | [H-Index](https://leetcode.com/problems/h-index/) | Calculer l'indice h d'un chercheur à partir du nombre de citations de ses articles. |
 | [`mp2i/moyen/koko_eating_bananas.c`](mp2i/moyen/koko_eating_bananas.c) | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Vitesse minimale pour manger tous les tas de bananes en au plus h heures. |
 | [`mp2i/moyen/kth_largest_element_in_an_array.c`](mp2i/moyen/kth_largest_element_in_an_array.c) | [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Trouver le k-ième plus grand élément d'un tableau non trié. |
-| [`mp2i/moyen/kth_smallest_element_in_a_bst.c`](mp2i/moyen/kth_smallest_element_in_a_bst.c) | [Kth Smallest Element In A Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | Trouver la k-ième plus petite valeur d'un arbre binaire de recherche. |
-| [`mp2i/moyen/longest_substring_without_repeating_characters.c`](mp2i/moyen/longest_substring_without_repeating_characters.c) | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Taille d'un plus long facteur sans caractère répété. |
+| [`mp2i/moyen/last_stone_weight.c`](mp2i/moyen/last_stone_weight.c) | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Détruire deux à deux les deux plus lourdes pierres jusqu'à en laisser au plus une. |
 | [`mp2i/moyen/longest_palindromic_substring.c`](mp2i/moyen/longest_palindromic_substring.c) | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Trouver un plus long facteur palindrome d'une chaîne. |
+| [`mp2i/moyen/longest_substring_without_repeating_characters.c`](mp2i/moyen/longest_substring_without_repeating_characters.c) | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Taille d'un plus long facteur sans caractère répété. |
 | [`mp2i/moyen/lowest_common_ancestor_of_a_binary_tree.c`](mp2i/moyen/lowest_common_ancestor_of_a_binary_tree.c) | [Lowest Common Ancestor Of A Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Plus proche ancêtre commun de deux nœuds dans un arbre binaire. |
-| [`mp2i/moyen/max_area_of_island.c`](mp2i/moyen/max_area_of_island.c) | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | Aire maximale d'une île dans une grille binaire. |
 | [`mp2i/moyen/maximum_subarray.c`](mp2i/moyen/maximum_subarray.c) | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Somme maximale d'un sous-tableau contigu. |
 | [`mp2i/moyen/minimum_path_sum.c`](mp2i/moyen/minimum_path_sum.c) | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | Chemin de coût minimal dans une grille. |
-| [`mp2i/moyen/number_of_islands.c`](mp2i/moyen/number_of_islands.c) | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | Compter le nombre d'îles dans une grille binaire. |
 | [`mp2i/moyen/possible_bipartition.c`](mp2i/moyen/possible_bipartition.c) | [Possible Bipartition](https://leetcode.com/problems/possible-bipartition/) | Déterminer si un graphe non orienté peut être partitionné en deux groupes sans arête interne. |
-| [`mp2i/moyen/powx_n.c`](mp2i/moyen/powx_n.c) | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Calculer x puissance n pour un entier relatif n. |
 | [`mp2i/moyen/search_in_rotated_sorted_array.c`](mp2i/moyen/search_in_rotated_sorted_array.c) | [Search In Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Rechercher un élément dans un tableau trié ayant subi une rotation. |
+| [`mp2i/moyen/shortest_cycle_in_a_graph.c`](mp2i/moyen/shortest_cycle_in_a_graph.c) | [Shortest Cycle In A Graph](https://leetcode.com/problems/shortest-cycle-in-a-graph/) | Longueur d'un plus court cycle dans un graphe non orienté. |
 | [`mp2i/moyen/shortest_path_in_binary_matrix.c`](mp2i/moyen/shortest_path_in_binary_matrix.c) | [Shortest Path In Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | Longueur d'un plus court chemin en 8 directions dans une grille binaire. |
-| [`mp2i/moyen/sort_colors.c`](mp2i/moyen/sort_colors.c) | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Trier en place un tableau contenant uniquement 0, 1 et 2 en un seul passage. |
-| [`mp2i/moyen/validate_binary_search_tree.c`](mp2i/moyen/validate_binary_search_tree.c) | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Vérifier qu'un arbre binaire est un arbre binaire de recherche. |
 
 ### Difficile
 
@@ -55,7 +56,6 @@ Pour supprimer les exécutables générés : `make clean`.
 | [`mp2i/difficile/median_of_two_sorted_arrays.c`](mp2i/difficile/median_of_two_sorted_arrays.c) | [Median Of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Trouver la médiane de deux tableaux triés en temps logarithmique. |
 | [`mp2i/difficile/merge_k_sorted_lists.c`](mp2i/difficile/merge_k_sorted_lists.c) | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Fusionner k listes chaînées triées. |
 | [`mp2i/difficile/reverse_pairs.c`](mp2i/difficile/reverse_pairs.c) | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Compter les couples (i, j) tels que i < j et nums[i] > 2 * nums[j]. |
-| [`mp2i/difficile/shortest_cycle_in_a_graph.c`](mp2i/difficile/shortest_cycle_in_a_graph.c) | [Shortest Cycle In A Graph](https://leetcode.com/problems/shortest-cycle-in-a-graph/) | Longueur d'un plus court cycle dans un graphe non orienté. |
 | [`mp2i/difficile/shortest_palindrome.c`](mp2i/difficile/shortest_palindrome.c) | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | Plus court palindrome obtenu en ajoutant des lettres au début d'un mot. |
 | [`mp2i/difficile/split_array_largest_sum.c`](mp2i/difficile/split_array_largest_sum.c) | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Découper un tableau en k tranches contiguës en minimisant la plus grande somme. |
 | [`mp2i/difficile/trapping_rain_water.c`](mp2i/difficile/trapping_rain_water.c) | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Quantité d'eau retenue par un relief en barres. |

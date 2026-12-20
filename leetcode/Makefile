@@ -1,5 +1,6 @@
 CC := gcc
-CFLAGS := -g -Wall -Wextra -Wno-unused-parameter -fsanitize=address,undefined
+CFLAGS := -g -Wall -Wextra -Wno-unused-parameter -I. -fsanitize=address,undefined
+VPATH := $(wildcard */*)
 
 .PHONY: clean
 

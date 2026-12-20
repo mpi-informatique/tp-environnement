@@ -3,7 +3,7 @@
 // Plus proche ancêtre commun de deux nœuds dans un arbre binaire.
 
 #include <stdlib.h>
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for a binary tree node.

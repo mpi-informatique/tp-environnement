@@ -3,7 +3,7 @@
 // Fusionner deux listes chaînées triées.
 
 #include <stdlib.h>
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for singly-linked list.

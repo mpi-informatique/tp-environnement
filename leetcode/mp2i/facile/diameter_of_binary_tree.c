@@ -2,7 +2,7 @@
 // https://leetcode.com/problems/diameter-of-binary-tree/
 // Longueur du plus long chemin entre deux nœuds d'un arbre binaire.
 
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for a binary tree node.

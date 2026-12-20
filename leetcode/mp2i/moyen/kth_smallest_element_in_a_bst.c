@@ -2,7 +2,7 @@
 // https://leetcode.com/problems/kth-smallest-element-in-a-bst/
 // Trouver la k-ième plus petite valeur d'un arbre binaire de recherche.
 
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for a binary tree node.

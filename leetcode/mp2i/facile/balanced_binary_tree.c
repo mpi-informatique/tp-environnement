@@ -3,7 +3,7 @@
 // Tester si un arbre binaire est équilibré en hauteur.
 
 #include <stdbool.h>
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for a binary tree node.

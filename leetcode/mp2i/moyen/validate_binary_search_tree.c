@@ -3,7 +3,7 @@
 // Vérifier qu'un arbre binaire est un arbre binaire de recherche.
 
 #include <stdbool.h>
-#include "leetcode.h"
+#include "leetcode.h" // à retirer pour soumettre sur LeetCode
 
 /**
  * Definition for a binary tree node.
